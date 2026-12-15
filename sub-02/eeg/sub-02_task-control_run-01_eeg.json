@@ -3,5 +3,8 @@
   "TaskDescription": "Virtual stick-balancing task (Control condition). Participants stabilized a virtual inverted pendulum using a 2-axis joystick. Control: baseline parameters (no delay, no noise). Skilled: same as Control but after learning.",
   "InstitutionName": "Kyoto University",
   "PowerLineFrequency": 60,
-  "EEGReference": "robust average (computed by PREP pipeline)"
+  "EEGReference": "robust average (computed by PREP pipeline)",
+  "SamplingFrequency": 200.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 138.57
 }

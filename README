@@ -15,7 +15,7 @@ Shimokado et al., "Post-intervention high-beta synchronization tracks stable-man
 
 Preprocessed EEG EEGLAB .set files for the **Control** and **Skilled** task conditions were converted to BIDS. Behavioral dynamics data (.csv files) and the Delayed/Noisy task conditions (which had no corresponding EEG files in the source) were not included.
 
-263 EEG trial files across 7 subjects and 2 conditions converted; approximately 0.0 h of EEG recorded.
+263 EEG trial files across 7 subjects and 2 conditions converted; approximately 10.1 h of EEG recorded.
 
 ## Task labels
 
