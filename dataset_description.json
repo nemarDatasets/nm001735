@@ -1,0 +1,42 @@
+{
+  "Name": "Post-intervention high-beta synchronization tracks stable-manifold alignment  during stick-balancing learning",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "PREP pipeline",
+      "Description": "Line noise attenuation (60 Hz) and channel interpolation"
+    },
+    {
+      "Name": "Bandpass filter",
+      "Description": "1\u201370 Hz bandpass filter applied"
+    },
+    {
+      "Name": "ICA (ICLabel)",
+      "Description": "Extended Infomax ICA; retaining Brain-classified components"
+    },
+    {
+      "Name": "Downsample",
+      "Description": "Downsampled to 200 Hz"
+    },
+    {
+      "Name": "Re-reference",
+      "Description": "Re-referenced to robust average"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Nomura, Taishin"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/23858574",
+      "DOI": "10.5281/zenodo.23858574",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/23858574"
+  ],
+  "Version": "1.0.0"
+}

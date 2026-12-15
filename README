@@ -1,0 +1,48 @@
+# Post-intervention high-beta synchronization tracks stable-manifold alignment  during stick-balancing learning
+
+**Source:** https://zenodo.org/records/23858574
+**DOI:** 10.5281/zenodo.23858574
+**License:** CC BY 4.0
+
+## Overview
+
+This is a **derivative** BIDS dataset containing preprocessed EEG data from 7 healthy participants who performed a virtual stick-balancing task. The original data was deposited by the Nomura Lab, Graduate School of Informatics, Kyoto University.
+
+The data corresponds to the publication:
+Shimokado et al., "Post-intervention high-beta synchronization tracks stable-manifold alignment during stick-balancing learning" (Neuroscience Letters).
+
+## Conversion scope
+
+Preprocessed EEG EEGLAB .set files for the **Control** and **Skilled** task conditions were converted to BIDS. Behavioral dynamics data (.csv files) and the Delayed/Noisy task conditions (which had no corresponding EEG files in the source) were not included.
+
+263 EEG trial files across 7 subjects and 2 conditions converted; approximately 0.0 h of EEG recorded.
+
+## Task labels
+
+| task | description |
+|------|-------------|
+| control | Baseline parameters (Delta_a=0 s, sigma_a=0 Nm) |
+| skilled | Post-learning performance (same parameters as Control) |
+
+Runs correspond to individual trial files (trial01, trial02, ...).
+
+## Preprocessing (applied by depositing authors)
+
+1. Line noise attenuation at 60 Hz via PREP pipeline and channel interpolation
+2. Band-pass filtering 1–70 Hz
+3. Downsampling to 200 Hz
+4. Extended Infomax ICA; retaining ICLabel Brain-classified components
+5. Re-reference to robust average
+
+Source acquisition parameters and raw recordings are not included in this deposit.
+
+## Ethics
+
+IRB approval details were not included in the upstream Zenodo deposit
+(10.5281/zenodo.23858574) or in the associated publication
+(Shimokado et al., Neuroscience Letters). Interested readers should contact
+the depositing authors for ethics documentation.
+
+## Citation
+
+Nomura, T. (10.5281/zenodo.23858574). Post-intervention high-beta synchronization tracks stable-manifold alignment  during stick-balancing learning. Zenodo. https://doi.org/10.5281/zenodo.23858574

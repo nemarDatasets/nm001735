@@ -1,0 +1,5 @@
+1.0.0 2026-12-15
+  - Initial derivative BIDS conversion from Zenodo record 23858574.
+  - Control and Skilled condition EEG files for 7 subjects converted.
+  - Dynamics CSV behavioral data not included (not EEG).
+  - Delayed and Noisy conditions not included (no EEG files in source).
