@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Nomura, Taishin": {
+      "orcid": "0000-0002-6545-2097",
+      "affiliations": [
+        {
+          "name": "Kyoto University",
+          "identifier": "https://ror.org/02kpeqv85",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23858574",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001735",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001735",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Post-intervention high-beta synchronization tracks stable-manifold alignment  during stick-balancing learning",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "7.27 GB (264 files)"
+  ],
+  "formats": [
+    ".json",
+    ".set",
+    ".tsv"
+  ],
+  "description": "A derivative BIDS dataset of preprocessed EEG from 7 healthy participants performing a virtual stick-balancing task. It covers Control and Skilled task conditions, with 263 trial files, and supports analysis of post-intervention high-beta synchronization and its relation to stable-manifold alignment during motor learning.",
+  "methods_description": "Preprocessed EEGLAB data were converted to BIDS. Preprocessing included PREP line noise attenuation at 60 Hz with channel interpolation, 1-70 Hz band-pass filtering, downsampling to 200 Hz, extended Infomax ICA retaining ICLabel Brain-classified components, and robust average re-referencing.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "stick balancing"
+    },
+    {
+      "term": "motor learning"
+    },
+    {
+      "term": "high-beta synchronization"
+    },
+    {
+      "term": "stable manifold"
+    },
+    {
+      "term": "Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+    }
+  ],
+  "source_hash": "759f7484682aacf502e54e7e6641127cbb7a40019d93f0706487219e30eb0f28"
+}
