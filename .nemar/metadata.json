@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Post-intervention high-beta synchronization tracks stable-manifold alignment  during stick-balancing learning",
-  "description": "A derivative BIDS dataset of preprocessed EEG from 7 healthy participants performing a virtual stick-balancing task, deposited by the Nomura Lab (Graduate School of Informatics, Kyoto University) and corresponding to the publication by Shimokado et al. in Neuroscience Letters. It covers Control and Skilled task conditions, with 263 trial files totaling about 10.1 hours of recording. The data support analysis of post-intervention high-beta synchronization and its relation to stable-manifold alignment during motor learning.",
-  "methods_description": "Preprocessing by the depositing authors comprised PREP-based 60 Hz line noise attenuation with channel interpolation, 1–70 Hz band-pass filtering, downsampling to 200 Hz, extended Infomax ICA retaining ICLabel Brain components, and re-referencing to a robust average. Participants performed a virtual stick-balancing task under Control and Skilled (post-learning) conditions.",
+  "description": "A derivative BIDS dataset of preprocessed EEG from 7 healthy participants performing a virtual stick-balancing task. It includes 263 trial recordings (about 10.1 h) from Control and Skilled task conditions, used to study high-beta synchronization and stable-manifold alignment during motor learning. Data were cleaned with PREP, band-pass filtering, ICA/ICLabel, downsampling and robust average re-referencing.",
+  "methods_description": "Preprocessing by the depositing authors: PREP line-noise attenuation at 60 Hz with channel interpolation, 1-70 Hz band-pass filtering, downsampling to 200 Hz, extended Infomax ICA retaining ICLabel Brain components, and robust average re-referencing. Participants performed a virtual stick-balancing task under Control and Skilled conditions.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,18 +26,18 @@
       "term": "stick balancing"
     },
     {
-      "term": "high-beta synchronization"
+      "term": "motor learning"
     },
     {
-      "term": "motor learning"
+      "term": "high-beta synchronization"
     },
     {
       "term": "stable manifold"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Postural Balance",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004856"
     }
   ],
   "related_identifiers": [
@@ -55,6 +55,11 @@
       "identifier": "https://nemar.org/dataset/nm001735",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.64898/2026.10.27.762123",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -63,12 +68,13 @@
     "eeg"
   ],
   "sizes": [
-    "7.27 GB (264 files)"
+    "7.37 GB (289 files)"
   ],
   "formats": [
     ".json",
     ".set",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "ccca1c115d1fa3dca3197d44be1264b0717ebb59d15bc27642e948f97e306381"
+  "source_hash": "da6f96d489d8ba5511e95fea0154e672da8e0762f23fad385652361e73f38004"
 }
