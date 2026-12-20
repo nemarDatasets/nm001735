@@ -36,12 +36,18 @@ Runs correspond to individual trial files (trial01, trial02, ...).
 
 Source acquisition parameters and raw recordings are not included in this deposit.
 
+## Events
+
+No `*_events.tsv` files are included in this release because each EEGLAB `.set` file in the upstream Zenodo deposit represents an individual stick-balancing trial without separate event-marker tables.
+
+## File Layout
+
+- `sub-01/` through `sub-07/`: per-participant `eeg/` directories containing 263 preprocessed EEGLAB `.set`/`.fdt` recordings (`sub-*_task-{control,skilled}_run-*_eeg.set`) and companion `*_eeg.json` sidecars (200 Hz, 60 Hz power line frequency, robust average reference).
+- Root metadata: `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, and `README`.
+
 ## Ethics
 
-IRB approval details were not included in the upstream Zenodo deposit
-(10.5281/zenodo.23858574) or in the associated publication
-(Shimokado et al., Neuroscience Letters). Interested readers should contact
-the depositing authors for ethics documentation.
+As documented in the associated study by Shimokado et al. (`https://doi.org/10.64898/2026.10.27.762123`), the experimental protocol was approved by the Ethics Committee of the Graduate School of Informatics, Kyoto University (approval no. `KUIS-ERA-2025-009`), and all participating healthy young adults provided written informed consent prior to participation.
 
 ## Citation
 

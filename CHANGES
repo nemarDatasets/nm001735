@@ -1,5 +1,6 @@
-1.0.0 2026-12-15
-  - Initial derivative BIDS conversion from Zenodo record 23858574.
-  - Control and Skilled condition EEG files for 7 subjects converted.
-  - Dynamics CSV behavioral data not included (not EEG).
-  - Delayed and Noisy conditions not included (no EEG files in source).
+1.0.1	2026-12-20
+	- Added verified EthicsApprovals and README Ethics section citing Shimokado et al. (doi:10.64898/2026.10.27.762123; Ethics Committee of the Graduate School of Informatics, Kyoto University, approval no. KUIS-ERA-2025-009).
+	- Added File Layout and Events sections to README and wrote official CC-BY-4.0 LICENSE text.
+
+1.0.0	2026-12-15
+	- Initial derivative BIDS conversion from Zenodo record 23858574 (263 preprocessed EEGLAB .set recordings across 7 subjects and Control/Skilled conditions; dynamics CSV and Delayed/Noisy conditions without EEG omitted).
