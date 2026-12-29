@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Post-intervention high-beta synchronization tracks stable-manifold alignment  during stick-balancing learning",
-  "description": "A derivative BIDS dataset of preprocessed EEG from 7 healthy participants performing a virtual stick-balancing task. It includes 263 trial recordings (about 10.1 h) from Control and Skilled task conditions, used to study high-beta synchronization and stable-manifold alignment during motor learning. Data were cleaned with PREP, band-pass filtering, ICA/ICLabel, downsampling and robust average re-referencing.",
-  "methods_description": "Preprocessing by the depositing authors: PREP line-noise attenuation at 60 Hz with channel interpolation, 1-70 Hz band-pass filtering, downsampling to 200 Hz, extended Infomax ICA retaining ICLabel Brain components, and robust average re-referencing. Participants performed a virtual stick-balancing task under Control and Skilled conditions.",
+  "description": "This derivative BIDS dataset contains preprocessed EEG from 7 healthy participants performing a virtual stick-balancing task. It covers Control and Skilled task conditions, with 263 trial recordings (about 10.1 h) preprocessed with PREP line-noise attenuation, 1–70 Hz filtering, ICA/ICLabel cleaning, downsampling to 200 Hz and robust average re-referencing. It supports investigation of high-beta synchronization and stable-manifold alignment during motor learning.",
+  "methods_description": "Preprocessing by the depositing authors: PREP line noise attenuation (60 Hz) and channel interpolation, 1–70 Hz band-pass filtering, downsampling to 200 Hz, extended Infomax ICA retaining ICLabel Brain components, and robust average re-referencing. Participants performed a virtual stick-balancing task under Control and post-learning Skilled conditions.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,9 +35,9 @@
       "term": "stable manifold"
     },
     {
-      "term": "Postural Balance",
+      "term": "Electroencephalography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004856"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -68,13 +68,14 @@
     "eeg"
   ],
   "sizes": [
-    "7.37 GB (289 files)"
+    "7.27 GB (264 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".set",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "da6f96d489d8ba5511e95fea0154e672da8e0762f23fad385652361e73f38004"
+  "source_hash": "d3410bdd05add00642dc6df136d60b14ff87709bc86d07ac1e67bc4668c7265c"
 }
