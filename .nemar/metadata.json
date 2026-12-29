@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Post-intervention high-beta synchronization tracks stable-manifold alignment  during stick-balancing learning",
-  "description": "This derivative BIDS dataset contains preprocessed EEG from 7 healthy participants performing a virtual stick-balancing task. It covers Control and Skilled task conditions, with 263 trial recordings (about 10.1 h) preprocessed with PREP line-noise attenuation, 1–70 Hz filtering, ICA/ICLabel cleaning, downsampling to 200 Hz and robust average re-referencing. It supports investigation of high-beta synchronization and stable-manifold alignment during motor learning.",
-  "methods_description": "Preprocessing by the depositing authors: PREP line noise attenuation (60 Hz) and channel interpolation, 1–70 Hz band-pass filtering, downsampling to 200 Hz, extended Infomax ICA retaining ICLabel Brain components, and robust average re-referencing. Participants performed a virtual stick-balancing task under Control and post-learning Skilled conditions.",
+  "description": "A derivative BIDS dataset of preprocessed EEG from 7 healthy participants performing a virtual stick-balancing task. It comprises 263 trial recordings (about 10.1 h) from Control and Skilled task conditions, and supports investigation of post-intervention high-beta synchronization and stable-manifold alignment during motor learning. Data were preprocessed with PREP line-noise attenuation and channel interpolation, band-pass filtering, downsampling, ICA-based artifact rejection, and robust average re-referencing.",
+  "methods_description": "Preprocessed EEGLAB recordings were produced with the PREP pipeline (60 Hz line noise attenuation and channel interpolation), 1–70 Hz band-pass filtering, downsampling to 200 Hz, extended Infomax ICA retaining ICLabel Brain-classified components, and robust average re-referencing. Participants performed a virtual stick-balancing task under Control and Skilled (post-learning) conditions.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,9 +35,7 @@
       "term": "stable manifold"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "derivative dataset"
     }
   ],
   "related_identifiers": [
@@ -68,7 +66,7 @@
     "eeg"
   ],
   "sizes": [
-    "7.27 GB (264 files)"
+    "14.53 GB (527 files)"
   ],
   "formats": [
     ".json",
@@ -77,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d3410bdd05add00642dc6df136d60b14ff87709bc86d07ac1e67bc4668c7265c"
+  "source_hash": "e3f84d0000c6181991d19a0c805620b19fb9602075de1744f37464583ce38d35"
 }
