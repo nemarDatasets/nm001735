@@ -9,7 +9,7 @@
     },
     {
       "Name": "Bandpass filter",
-      "Description": "1\u201370 Hz bandpass filter applied"
+      "Description": "1–70 Hz bandpass filter applied"
     },
     {
       "Name": "ICA (ICLabel)",
@@ -42,5 +42,6 @@
   "Version": "1.0.1",
   "EthicsApprovals": [
     "The experimental protocol was approved by the Ethics Committee of the Graduate School of Informatics, Kyoto University (approval no. KUIS-ERA-2025-009), and all participants provided written informed consent (Shimokado et al., doi:10.64898/2026.10.27.762123)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001735"
 }
