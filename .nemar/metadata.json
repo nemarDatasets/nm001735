@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Post-intervention high-beta synchronization tracks stable-manifold alignment  during stick-balancing learning",
-  "description": "A derivative BIDS dataset of preprocessed EEG from 7 healthy participants performing a virtual stick-balancing task. It comprises 263 trial recordings (about 10.1 h) from Control and Skilled task conditions, and supports investigation of post-intervention high-beta synchronization and stable-manifold alignment during motor learning. Data were preprocessed with PREP line-noise attenuation and channel interpolation, band-pass filtering, downsampling, ICA-based artifact rejection, and robust average re-referencing.",
-  "methods_description": "Preprocessed EEGLAB recordings were produced with the PREP pipeline (60 Hz line noise attenuation and channel interpolation), 1–70 Hz band-pass filtering, downsampling to 200 Hz, extended Infomax ICA retaining ICLabel Brain-classified components, and robust average re-referencing. Participants performed a virtual stick-balancing task under Control and Skilled (post-learning) conditions.",
+  "description": "A derivative BIDS dataset of preprocessed EEG from 7 healthy participants performing a virtual stick-balancing task. It contains 263 trial recordings (about 10.1 hours) from a baseline Control condition and a post-learning Skilled condition. The recordings support analysis of high-beta synchronization and stable-manifold alignment during motor skill learning.",
+  "methods_description": "Preprocessing by the depositing authors included PREP line-noise attenuation at 60 Hz with channel interpolation, 1–70 Hz band-pass filtering, downsampling to 200 Hz, extended Infomax ICA retaining ICLabel Brain-classified components, and re-referencing to the robust average. Participants performed a virtual stick-balancing task under Control and Skilled conditions.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,7 +35,24 @@
       "term": "stable manifold"
     },
     {
-      "term": "derivative dataset"
+      "term": "Postural Balance",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004856"
+    },
+    {
+      "term": "Motor Skills",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009048"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
     }
   ],
   "related_identifiers": [
@@ -75,5 +92,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e3f84d0000c6181991d19a0c805620b19fb9602075de1744f37464583ce38d35"
+  "source_hash": "31bdc05cf18d8d9df59234b2280485ea1eab54a16e2e20659f8e0fb400e154b0"
 }
