@@ -1,3 +1,6 @@
+1.0.3	2026-12-31
+  - Restored 263 flattened git-annex pointer(s) to mode-120000 symlinks.
+
 1.0.2	2026-12-29
 	- Wrote the 263 .set files anew without texts that are not needed. Signals, events and channel data are unchanged.
 
